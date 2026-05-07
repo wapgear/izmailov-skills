@@ -1,0 +1,13 @@
+{
+  "name": "izmailov",
+  "owner": {
+    "name": "Anton Izmailov"
+  },
+  "plugins": [
+    {
+      "name": "izmailov",
+      "source": "./",
+      "description": "Izmailov's Claude Code workflows for software development"
+    }
+  ]
+}

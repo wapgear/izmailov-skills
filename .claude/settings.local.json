@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/antonizmailov/.claude/**)",
+      "Read(//Users/antonizmailov/.claude/skills/**)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh api *)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl *)",
+      "Bash(gh pr *)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Skill(izmailov:humanize)",
+      "WebFetch(domain:docs.claude.com)"
+    ]
+  }
+}
